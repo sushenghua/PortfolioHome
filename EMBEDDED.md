@@ -96,7 +96,8 @@ The original product the nRF port above came from: a 3D-printed cooling dock for
 ### [`InternetConnectionControlDemo`](https://github.com/sushenghua/InternetConnectionControlDemo) — firmware
 
 <p align="center">
-  <a href="https://github.com/sushenghua/InternetConnectionControlDemo"><img src="https://raw.githubusercontent.com/sushenghua/InternetConnectionControlDemo/main/docs/device/minion1.jpg" alt="ESP32-C6 dev board running the Minion firmware" width="360"></a>
+  <a href="https://github.com/sushenghua/InternetConnectionControlDemo"><img src="https://raw.githubusercontent.com/sushenghua/InternetConnectionControlDemo/main/docs/device/minion1.jpg" alt="ESP32-C6 dev board running the Minion firmware" height="420"></a>
+  <a href="https://github.com/sushenghua/InternetConnectionControlDemo"><img src="https://raw.githubusercontent.com/sushenghua/InternetConnectionControlDemo/main/docs/screen-shot/mobileapp-screen2.png" alt="Mobile app listing router clients with block and unblock buttons" height="420"></a>
 </p>
 
 An ESP32-C6 device (the "Minion") that logs into home routers through their admin APIs and enforces a daily online-time budget per child at the MAC-filter level. One command interpreter serves HTTP, WebSocket, and BLE, so the web console and the phone app send the same commands. The repo holds docs and screenshots. The web console and mobile app are on the [web / mobile page](WEB.md#internetconnectioncontroldemo--web-console-and-mobile-app).
