@@ -34,13 +34,13 @@ Embedded firmware in C and C++ on ESP32, STM32 and nRF52, with FreeRTOS, ESP-IDF
   <a href="https://github.com/sushenghua/GardenAI"><img src="https://raw.githubusercontent.com/sushenghua/GardenAI/main/docs/deployment/garden-bed.jpg" alt="Watering node PCB in its outdoor box on a raised garden bed, with the water bucket and drip line" height="300"></a>
 </p>
 
-Battery and solar garden nodes report over MQTT to a Python server that decides when to water; the device does not decide on its own.
+Battery and solar garden nodes report over MQTT to a Python server that decides when to water. A watering node falls back to its own copy of the schedule only when the server doesn't answer.
 
-- Nodes: ESP32-C6 watering node (12 V pump, BTS7960, RS485 soil probe, pump guard and cycle watchdog), ESP32-S3 vertical farm controller, and nRF52840 solar sensors (Zephyr, MCUboot) behind an ESP32-S3 BLE gateway.
+- Nodes: watering node (12 V pump, BTS7960, RS485 soil probe, pump guard and cycle watchdog) on a hand-wired ESP32-C6 build and an ESP32-S3 PCB, ESP32-S3 vertical farm controller, solar ESP32-S3 camera node whose photos a vision model checks, and nRF52840 solar sensors (Zephyr, MCUboot) behind an ESP32-S3 BLE gateway.
 - Server: strategies over any node's readings, rain forecast, and an evaporation water balance; nodes keep an offline copy.
 - Signed OTA for every node type, BLE included: canary first, stable after approval, rollback on the node.
 - Two fabricated PCBs (ESP32-S3 watering board, nRF52840 carrier), generated from Python scripts with a small grid router.
-- Tests: 324 server, 187 client, 74 firmware host tests.
+- Tests: 368 server, 242 client, 92 firmware host tests.
 
 ### [`RoamoodDemo`](https://github.com/sushenghua/RoamoodDemo) — hardware and firmware
 
